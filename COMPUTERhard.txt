@@ -1,0 +1,150 @@
+Which of these is a low-level programming language?
+Python
+C
+Assembly
+Java
+3
+Which data structure uses FIFO (First In First Out) principle?
+Stack
+Queue
+Array
+Linked List
+2
+Which protocol is used to securely browse websites?
+HTTP
+HTTPS
+FTP
+SMTP
+2
+Which type of memory is non-volatile and can be electronically erased and reprogrammed?
+RAM
+ROM
+EEPROM
+Cache
+3
+Which of these is used for network address translation?
+Router
+Switch
+Modem
+Hub
+1
+Which database model stores data in tables with rows and columns?
+Hierarchical
+Network
+Relational
+Object-oriented
+3
+Which algorithm is used to find the shortest path in a weighted graph?
+Binary Search
+Dijkstra’s Algorithm
+Merge Sort
+Prim’s Algorithm
+2
+Which of these is used for version control in software development?
+Git
+Jenkins
+Docker
+Linux
+1
+Which CPU component directs the flow of data between memory and processors?
+ALU
+Control Unit
+Cache
+Register
+2
+Which of these is an example of NoSQL database?
+MySQL
+MongoDB
+Oracle
+PostgreSQL
+2
+Which sorting algorithm has the best average-case complexity among these?
+Bubble Sort
+Quick Sort
+Selection Sort
+Insertion Sort
+2
+Which type of malware records keystrokes to steal information?
+Virus
+Trojan
+Spyware
+Adware
+3
+Which computer architecture uses a single memory space for instructions and data?
+Harvard Architecture
+Von Neumann Architecture
+RISC Architecture
+CISC Architecture
+2
+Which cloud service provides hardware resources on demand?
+SaaS
+PaaS
+IaaS
+DaaS
+3
+Which encryption algorithm is symmetric-key?
+RSA
+AES
+ECC
+Diffie-Hellman
+2
+Which of these is a primary function of the OS kernel?
+Handle user input
+Manage hardware resources
+Create documents
+Edit images
+2
+Which of these protocols is used for transferring files over a network?
+FTP
+SMTP
+HTTP
+IMAP
+1
+Which of these is used to resolve domain names to IP addresses?
+DNS
+DHCP
+IP
+ARP
+1
+Which type of loop executes at least once regardless of condition?
+While
+For
+Do-while
+Foreach
+3
+Which RAID level provides both redundancy and performance improvement?
+RAID 0
+RAID 1
+RAID 5
+RAID 10
+4
+Which of these is used for containerization in software deployment?
+Git
+Docker
+Jenkins
+VMware
+2
+Which logic gate outputs true only when both inputs are true?
+OR
+AND
+XOR
+NAND
+2
+Which layer of the OSI model is responsible for routing?
+Data Link
+Network
+Transport
+Application
+2
+Which programming paradigm focuses on objects and classes?
+Procedural
+Functional
+Object-Oriented
+Logical
+3
+Which of these is used to prevent unauthorized access to a network?
+Firewall
+Router
+Switch
+Hub
+1

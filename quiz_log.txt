@@ -1,0 +1,70 @@
+Sat Dec 13 15:41:05 2025
+Talia
+40
+SCIENCE        easy        13        2         
+IQ             easy        8         1         
+HISTORY        easy        23        0         
+COMPUTER       easy        24        1         
+COMPUTER       easy        25        1         
+IQ             easy        20        1         
+COMPUTER       easy        18        1         
+SPORTS         easy        21        1         
+COMPUTER       easy        13        1         
+SPORTS         easy        14        1         
+
+Sat Dec 13 17:23:31 2025
+AMAL
+50
+SPORTS         easy        7         1         
+HISTORY        easy        9         1         
+IQ             easy        3         1         
+SPORTS         easy        12        1         
+SCIENCE        easy        13        1         
+SCIENCE        easy        24        1         
+IQ             easy        21        0         
+IQ             easy        20        1         
+SCIENCE        easy        5         1         
+COMPUTER       easy        21        1         
+
+Sun Dec 14 22:40:37 2025
+Armagahan
+67
+HISTORY        easy        25        1         
+IQ             easy        17        1         
+SPORTS         easy        10        1         
+IQ             easy        14        1         
+SPORTS         easy        21        1         
+COMPUTER       easy        13        1         
+IQ             easy        7         1         
+SCIENCE        easy        6         1         
+SPORTS         easy        13        1         
+SCIENCE        easy        12        1         
+
+Mon Dec 15 22:45:41 2025
+Gyaaaattt
+-9
+HISTORY        medium      24        0         
+COMPUTER       medium      12        0         
+HISTORY        medium      17        0         
+SPORTS         medium      12        0         
+COMPUTER       medium      6         1         
+SPORTS         medium      23        3         
+SPORTS         medium      25        2         
+COMPUTER       medium      9         1         
+IQ             medium      20        1         
+                                     2         
+
+Mon Dec 15 23:14:45 2025
+Meowl
+50
+SPORTS         easy        1         1         
+SCIENCE        easy        11        1         
+SPORTS         easy        9         1         
+SPORTS         easy        18        1         
+IQ             easy        25        1         
+IQ             easy        12        1         
+HISTORY        easy        12        1         
+SCIENCE        easy        12        1         
+SPORTS         easy        6         1         
+IQ             easy        6         1         
+

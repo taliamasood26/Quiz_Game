@@ -1,0 +1,150 @@
+Find the next number in the series: 3, 6, 12, 24, ?
+48
+36
+30
+60
+1
+Which number does not belong: 2, 5, 10, 17, 26?
+2
+5
+17
+26
+4
+If 7 × 3 = 21, and 6 × 4 = 24, what is 8 × 5?
+35
+40
+45
+30
+2
+What comes next in the pattern: A, C, F, J, ?
+O
+M
+P
+K
+1
+If yesterday was Wednesday, what day will it be two days after tomorrow?
+Monday
+Tuesday
+Thursday
+Friday
+4
+Which figure completes the pattern? Circle, Triangle, Square, Circle, Triangle, ?
+Square
+Circle
+Rectangle
+Triangle
+1
+If 2 pencils cost 3 dollars, how much do 7 pencils cost?
+10
+9
+10.5
+12
+3
+Find the missing number: 5, 10, 20, 40, ?
+70
+60
+80
+90
+3
+Which is the odd one out: 2, 3, 5, 9, 7?
+2
+3
+9
+5
+3
+If 4 + 5 = 20 and 3 + 6 = 18, what is 5 + 7?
+35
+40
+45
+60
+2
+What comes next: Z, X, V, T, ?
+R
+S
+Q
+P
+1
+If 3 + 5 = 28 and 4 + 6 = 40, what is 5 + 7?
+55
+60
+65
+70
+2
+Which number comes next: 1, 4, 9, 16, ?
+20
+25
+24
+21
+2
+If a clock shows 3:15, what is the angle between the hour and minute hand?
+0°
+7.5°
+15°
+30°
+2
+Which number does not belong: 11, 13, 17, 21, 19?
+11
+17
+21
+19
+3
+What comes next in the series: 2, 5, 10, 17, ?
+24
+26
+30
+28
+2
+If 5 × 2 = 15 and 6 × 3 = 24, what is 7 × 4?
+28
+35
+32
+30
+2
+Which figure is the odd one out: Square, Rectangle, Circle, Cube?
+Square
+Rectangle
+Circle
+Cube
+3
+Find the missing number: 3, 9, 27, ?
+36
+54
+81
+72
+3
+Which comes next: 1, 1, 2, 3, 5, 8, ?
+11
+12
+13
+14
+3
+If 2 + 3 = 10, 3 + 4 = 21, what is 4 + 5?
+36
+40
+45
+42
+4
+Which number is the odd one out: 16, 25, 36, 49, 55?
+16
+25
+49
+55
+4
+Find the next letter: B, D, G, K, ?
+N
+O
+M
+P
+1
+Which number comes next: 5, 10, 20, 35, ?
+45
+50
+55
+60
+3
+If today is Thursday, what day will it be 100 days later?
+Tuesday
+Monday
+Wednesday
+Saturday
+3

@@ -1,0 +1,150 @@
+Which of these is a programming language?
+HTML
+Python
+Windows
+Excel
+2
+Which part of the computer temporarily stores data while it is being processed?
+ROM
+Cache
+RAM
+Hard Disk
+3
+What does URL stand for?
+Uniform Resource Locator
+Universal Resource Link
+Uniform Reference Link
+Unique Resource Locator
+1
+Which of these is used to manage files and folders on a computer?
+Operating System
+Browser
+Printer
+Word Processor
+1
+Which of the following is an example of system software?
+MS Word
+Windows 10
+Chrome
+Adobe Photoshop
+2
+What is the primary function of an operating system?
+Manage hardware and software
+Create documents
+Send emails
+Design graphics
+1
+Which of these is used to protect a computer from viruses?
+Firewall
+Antivirus
+Router
+Browser
+2
+What does HTTP stand for?
+Hyper Text Transfer Protocol
+High Transfer Text Protocol
+Hyperlink Text Transfer Process
+Hyper Tool Transfer Protocol
+1
+Which of these is a type of computer network?
+LAN
+ROM
+CPU
+RAM
+1
+Which device is required to connect to the internet?
+Keyboard
+Router
+Monitor
+CPU
+2
+Which of these is used to edit images?
+MS Excel
+Paint
+Adobe Photoshop
+Notepad
+3
+Which storage device uses flash memory?
+Hard Disk
+SSD
+DVD
+Floppy Disk
+2
+Which of these is an input/output device?
+Keyboard
+Monitor
+Printer
+Touchscreen
+4
+Which programming language is mainly used for Android app development?
+C++
+Java
+Python
+HTML
+2
+Which of these is used to view websites?
+Google Chrome
+MS Word
+Excel
+PowerPoint
+1
+Which computer component is used for long-term storage of data?
+RAM
+ROM
+Hard Disk
+Cache
+3
+Which of these is an example of open-source software?
+Microsoft Office
+Linux
+Adobe Photoshop
+Windows 10
+2
+Which of these is a database management system?
+MySQL
+MS Word
+Excel
+PowerPoint
+1
+Which part of the CPU performs arithmetic and logical operations?
+Control Unit
+ALU
+RAM
+Cache
+2
+Which of the following is used for typing documents?
+MS Word
+MS Excel
+PowerPoint
+Paint
+1
+Which of these is a protocol used for sending emails?
+FTP
+SMTP
+HTTP
+DNS
+2
+Which technology is used for wireless internet connections?
+Ethernet
+Wi-Fi
+USB
+Bluetooth
+2
+Which of these is used to compress files?
+WinRAR
+MS Word
+Notepad
+Paint
+1
+Which of these stores data permanently and is non-volatile?
+RAM
+ROM
+Cache
+Registers
+2
+Which of these languages is mainly used for web page structure?
+C++
+HTML
+Python
+Java
+2

@@ -1,0 +1,150 @@
+What does CPU stand for?
+Central Process Unit
+Central Processing Unit
+Computer Processing Unit
+Central Power Unit
+2
+Which device is used to input data into a computer?
+Monitor
+Keyboard
+Printer
+Speaker
+2
+What does RAM stand for?
+Random Access Memory
+Read Access Memory
+Run Access Memory
+Read And Modify
+1
+Which device is used to display output from a computer?
+Keyboard
+Monitor
+Mouse
+Scanner
+2
+What is the permanent memory built into the computer called?
+RAM
+ROM
+Cache
+Hard Disk
+2
+Which part of the computer is known as the brain?
+Hard Disk
+CPU
+Monitor
+Mouse
+2
+Which of these is an example of input device?
+Printer
+Keyboard
+Monitor
+Speaker
+2
+Which of these is an example of output device?
+Keyboard
+Scanner
+Monitor
+Mouse
+3
+What is the full form of GUI?
+Graphical User Interface
+General User Input
+Graphical Uniform Interface
+General User Interface
+1
+Which key combination is used to copy in Windows?
+Ctrl + V
+Ctrl + X
+Ctrl + C
+Ctrl + Z
+3
+Which key combination is used to paste in Windows?
+Ctrl + C
+Ctrl + V
+Ctrl + X
+Ctrl + Z
+2
+What does HTML stand for?
+Hyper Text Markup Language
+High Text Machine Language
+Hyper Tool Multi Language
+Hyperlink Text Markup Language
+1
+Which one is a web browser?
+Google Chrome
+Microsoft Word
+Windows
+Excel
+1
+Which of these is an operating system?
+Microsoft Word
+Windows 10
+Excel
+PowerPoint
+2
+Which one is used to store data permanently?
+RAM
+ROM
+Hard Disk
+Cache
+3
+Which of these is used to connect computers to a network?
+Router
+Printer
+Monitor
+Mouse
+1
+Which of these is used to make presentations?
+Excel
+Word
+PowerPoint
+Paint
+3
+Which computer language is mainly used for web development?
+C++
+JavaScript
+Python
+C
+2
+Which device is used to scan documents?
+Keyboard
+Mouse
+Scanner
+Printer
+3
+Which of these is a storage device?
+CPU
+Mouse
+Hard Disk
+Monitor
+3
+Which device is used to listen to audio from the computer?
+Keyboard
+Speaker
+Printer
+Monitor
+2
+Which is the main component that controls the computer?
+Monitor
+CPU
+Keyboard
+Mouse
+2
+What is the basic unit of data in a computer?
+Bit
+Byte
+Kilobyte
+Megabyte
+1
+Which software is used to create spreadsheets?
+Word
+Excel
+PowerPoint
+Paint
+2
+Which of these is used to browse the internet?
+Notepad
+Google Chrome
+Calculator
+Paint
+2
